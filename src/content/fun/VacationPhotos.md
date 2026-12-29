@@ -2,7 +2,7 @@
 title: 'Vacation Photos'
 description: 'Some photos I took on vacation!'
 pubDate: 'Dec 28 2026'
-heroImage: '../../assets/VacationPhotos/HalfMoonCay.JPEG'
+heroImage: '../../assets/VacationPhotos/HalfMoonCay.jpeg'
 photoGallery: 'VacationPhotos'
 # Match filenames exactly, including capitalization. Omit or leave empty to hide a caption.
 ---
